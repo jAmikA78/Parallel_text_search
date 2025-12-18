@@ -1,0 +1,200 @@
+[
+  {
+    "timestamp": "2025-12-14 11:33:02",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "aaa",
+    "method": "Sequential Search",
+    "time": 0.006273971000155143,
+    "count": 0,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 11:33:05",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "aaa",
+    "method": "Parallel Search (8 Threads)",
+    "time": 0.005856061000486079,
+    "count": 0,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 11:33:07",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "aaa",
+    "method": "Sequential Search",
+    "time": 0.004061761000230035,
+    "count": 0,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 11:33:08",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "aaa",
+    "method": "Parallel Search (8 Threads)",
+    "time": 0.006889478999255516,
+    "count": 0,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 11:33:09",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "aaa",
+    "method": "Sequential Search",
+    "time": 0.0053024409999125055,
+    "count": 0,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 11:33:10",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "aaa",
+    "method": "Parallel Search (8 Threads)",
+    "time": 0.005661945000611013,
+    "count": 0,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 11:33:10",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "aaa",
+    "method": "Sequential Search",
+    "time": 0.0058135150002271985,
+    "count": 0,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 11:33:58",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "text",
+    "method": "Sequential Search",
+    "time": 0.004120706000321661,
+    "count": 16,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 11:34:08",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "text",
+    "method": "Parallel Search (8 Threads)",
+    "time": 0.00579543699950591,
+    "count": 16,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 11:34:12",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "text",
+    "method": "Sequential Search",
+    "time": 0.004732786999738892,
+    "count": 16,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 11:34:13",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "text",
+    "method": "Sequential Search",
+    "time": 0.004355298000518815,
+    "count": 16,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 11:34:13",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "text",
+    "method": "Parallel Search (8 Threads)",
+    "time": 0.0072646309999981895,
+    "count": 16,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 11:34:14",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "text",
+    "method": "Parallel Search (8 Threads)",
+    "time": 0.005361850000554114,
+    "count": 16,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 14:11:55",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "text",
+    "method": "Sequential Search",
+    "time": 0.005660193999574403,
+    "count": 16,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-14 14:11:57",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "text",
+    "method": "Parallel Search (8 Threads)",
+    "time": 0.005823186998895835,
+    "count": 16,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-18 11:15:03",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "text",
+    "method": "Sequential Search",
+    "time": 0.005618998999125324,
+    "count": 16,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-18 11:15:08",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "text",
+    "method": "Sequential Search",
+    "time": 0.005012331996113062,
+    "count": 16,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  },
+  {
+    "timestamp": "2025-12-18 11:16:58",
+    "file": "/media/jamika78/Data1/txt.txt",
+    "target": "text",
+    "method": "Parallel Search (8 Threads)",
+    "time": 0.007182715999078937,
+    "count": 16,
+    "chunk_size": 500,
+    "workers": 8,
+    "use_processes": false
+  }
+]
