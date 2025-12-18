@@ -120,4 +120,4 @@ Feel free to submit issues, feature requests, or pull requests to improve the to
 
 ## License
 
-This project is open source. Please check individual file headers for specific licensing information.
+This project under MIT license
