@@ -16,8 +16,6 @@ A powerful GUI application for searching text within large files using sequentia
 
 ## Screenshots
 
-### Main Interface (Dark Mode)
-![Main Interface Dark Mode](Assets/screenShots/Dark_mode.png)
 
 ### Search Results
 #### Sequential Search
@@ -32,6 +30,9 @@ A powerful GUI application for searching text within large files using sequentia
 
 ### Search History
 ![Search History](Assets/screenShots/History.png)
+
+### Dark Mode
+![Main Interface Dark Mode](Assets/screenShots/Dark_mode.png)
 
 ## Requirements
 
